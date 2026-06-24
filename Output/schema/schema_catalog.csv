@@ -1,0 +1,121 @@
+table_name,column_name,dtype,row_count,examples,semantic_description
+semantic_monthly_sales,order_month,TIMESTAMP,24,2017-11-01 | 2017-06-01 | 2018-08-01,Pre-aggregated monthly sales metrics. Use for monthly revenue and order trends.
+semantic_monthly_sales,order_count,BIGINT,24,6163 | 857 | 3937,Pre-aggregated monthly sales metrics. Use for monthly revenue and order trends.
+semantic_monthly_sales,item_count,BIGINT,24,125024 | 195349 | 77963,Pre-aggregated monthly sales metrics. Use for monthly revenue and order trends.
+semantic_monthly_sales,total_item_revenue,DOUBLE,24,23684537.490003537 | 101372125.31989728 | 310.8,Pre-aggregated monthly sales metrics. Use for monthly revenue and order trends.
+semantic_monthly_sales,total_shipping_revenue,DOUBLE,24,6883570.489998463 | 5694447.309997806 | 9141978.969999257,Pre-aggregated monthly sales metrics. Use for monthly revenue and order trends.
+semantic_monthly_sales,total_sales_value,DOUBLE,24,176872975.79004657 | 115227985.22002454 | 15028890.10999978,Pre-aggregated monthly sales metrics. Use for monthly revenue and order trends.
+semantic_orders,order_id,VARCHAR,89316,VjTVGzqe8U6R | 0QqNX4xLriht | z9Zr742C0ASe,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,customer_id,VARCHAR,89316,TDEBQrhIwApB | rgjb3WchpjHg | oZqYD7eyV1EJ,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,order_status,VARCHAR,89316,shipped | approved | unavailable,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,order_purchase_timestamp,TIMESTAMP_NS,89316,2018-04-23 21:03:00 | 2017-10-03 12:58:11 | 2017-09-11 17:35:25,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,order_month,TIMESTAMP,89316,2018-06-01 | 2017-08-01 | 2016-09-01,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,total_payment_value,DOUBLE,89316,107.01 | 298.17 | 279.54,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,max_payment_installments,BIGINT,89316,11 | 16 | 0,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,payment_types,VARCHAR,89316,credit_card | voucher | debit_card,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,customer_city,VARCHAR,89316,jandira | ilhabela | novo hamburgo,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_orders,customer_state,VARCHAR,89316,ES | GO | AM,"Preferred order-level view. Use for payment value, payment type, order status, customer city/state, and monthly order analysis."
+semantic_product_category_sales,product_category,VARCHAR,71,health_beauty | furniture_decor | electronics,Pre-aggregated category sales metrics. Use for top categories and category revenue ranking.
+semantic_product_category_sales,order_count,BIGINT,71,47 | 10 | 156,Pre-aggregated category sales metrics. Use for top categories and category revenue ranking.
+semantic_product_category_sales,item_count,BIGINT,71,26 | 161543 | 64,Pre-aggregated category sales metrics. Use for top categories and category revenue ranking.
+semantic_product_category_sales,total_item_revenue,DOUBLE,71,6529.460000000002 | 5508.130000000002 | 1625438.3799999356,Pre-aggregated category sales metrics. Use for top categories and category revenue ranking.
+semantic_product_category_sales,total_shipping_revenue,DOUBLE,71,1567.0399999999997 | 28928.130000000026 | 6783.959999999994,Pre-aggregated category sales metrics. Use for top categories and category revenue ranking.
+semantic_product_category_sales,total_sales_value,DOUBLE,71,485790.4299999995 | 1863500.8900000132 | 222860.49999999985,Pre-aggregated category sales metrics. Use for top categories and category revenue ranking.
+semantic_sales_items,order_id,VARCHAR,2529486,bwJVWupf2keN | DzNM8wrcMGFH | HqV5f8K2UYoA,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,customer_id,VARCHAR,2529486,tSG89uyaK6MS | rAV7gKaOWkEy | 8tpStNEuJ43p,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,order_status,VARCHAR,2529486,delivered | approved | canceled,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,order_purchase_timestamp,TIMESTAMP_NS,2529486,2018-07-17 15:21:10 | 2017-05-05 17:23:59 | 2017-08-16 22:58:04,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,order_month,TIMESTAMP,2529486,2017-10-01 | 2017-12-01 | 2017-04-01,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,product_id,VARCHAR,2529486,IUykT5z5LcPW | wdV7yJzaz3Su | l0Q038BC2u3G,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,product_category,VARCHAR,2529486,baby | audio | perfumery,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,seller_id,VARCHAR,2529486,2IxTbqKqgUdA | ruq0u2ZpAMDr | nQlmkVGs3xYh,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,item_revenue,DOUBLE,2529486,95.03 | 109.82 | 100.0,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,shipping_revenue,DOUBLE,2529486,34.12 | 6.57 | 99.34,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,item_total_value,DOUBLE,2529486,810.56 | 405.14 | 525.28,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,customer_city,VARCHAR,2529486,itaperuna | apora | sao joao de meriti,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+semantic_sales_items,customer_state,VARCHAR,2529486,SP | MG | DF,"Preferred item-level sales view. Use for product, category, revenue, shipping, seller, city, state, and month analysis."
+test_customers,customer_id,VARCHAR,38279,bjThJDPGWpGK | smZvvNLvV8Ez | u1tSwHWPaOmG,Raw Kaggle dataset table.
+test_customers,customer_zip_code_prefix,BIGINT,38279,4923 | 38182 | 9974,Raw Kaggle dataset table.
+test_customers,customer_city,VARCHAR,38279,aracati | sao jose | itaporanga,Raw Kaggle dataset table.
+test_customers,customer_state,VARCHAR,38279,RJ | BA | SP,Raw Kaggle dataset table.
+test_orderitems,order_id,VARCHAR,38279,y7ICBanZzdHp | xYh4tcmBf0pq | sZG0zVMaFAXJ,Raw Kaggle dataset table.
+test_orderitems,product_id,VARCHAR,38279,h6MCbrwh5kiC | aUvBxYvPYgvN | F7VM3KqshbPZ,Raw Kaggle dataset table.
+test_orderitems,seller_id,VARCHAR,38279,UsPT5m7V2m8I | 7OKhjPME8ZK3 | v4i9GZGfxgTZ,Raw Kaggle dataset table.
+test_orderitems,price,DOUBLE,38279,58.1 | 820.0 | 22.97,Raw Kaggle dataset table.
+test_orderitems,shipping_charges,DOUBLE,38279,2.46 | 14.0 | 35.87,Raw Kaggle dataset table.
+test_orders,order_id,VARCHAR,38279,u6rPMRAYIGig | yAmRuBPWp1vO | Tb14VgvCwPuw,Raw Kaggle dataset table.
+test_orders,customer_id,VARCHAR,38279,dQ0dqI8Qwlj8 | D1KiQOWblWjh | 11rzNuxGsM6E,Raw Kaggle dataset table.
+test_orders,order_purchase_timestamp,TIMESTAMP_NS,38279,2017-12-02 10:04:07 | 2017-08-28 20:36:01 | 2018-05-04 23:18:43,Raw Kaggle dataset table.
+test_orders,order_approved_at,TIMESTAMP_NS,38279,2018-05-28 23:35:19 | 2017-10-21 19:05:58 | 2018-06-10 13:37:06,Raw Kaggle dataset table.
+test_payments,order_id,VARCHAR,38279,u6rPMRAYIGig | yAmRuBPWp1vO | Tb14VgvCwPuw,Raw Kaggle dataset table.
+test_payments,payment_sequential,BIGINT,38279,1 | 17 | 12,Raw Kaggle dataset table.
+test_payments,payment_type,VARCHAR,38279,wallet | credit_card | voucher,Raw Kaggle dataset table.
+test_payments,payment_installments,BIGINT,38279,1 | 12 | 17,Raw Kaggle dataset table.
+test_payments,payment_value,DOUBLE,38279,257.42 | 158.58 | 118.61,Raw Kaggle dataset table.
+test_products,product_id,VARCHAR,38279,CApN1zdCu8Ad | i8rOWNVCU8SG | OyNjP3ysqnRA,Raw Kaggle dataset table.
+test_products,product_category_name,VARCHAR,38279,electronics | furniture_decor | health_beauty,Raw Kaggle dataset table.
+test_products,product_weight_g,DOUBLE,38279,8950.0 | 450.0 | 350.0,Raw Kaggle dataset table.
+test_products,product_length_cm,DOUBLE,38279,40.0 | 14.0 | 68.0,Raw Kaggle dataset table.
+test_products,product_height_cm,DOUBLE,38279,63.0 | 66.0 | 39.0,Raw Kaggle dataset table.
+test_products,product_width_cm,DOUBLE,38279,14.0 | 40.0 | 91.0,Raw Kaggle dataset table.
+train_customers,customer_id,VARCHAR,89316,UkqnhxmX7YMP | lZ0pUFQvjZNA | LooHWGt3K5gp,Raw Kaggle dataset table.
+train_customers,customer_zip_code_prefix,BIGINT,89316,1223 | 28630 | 57180,Raw Kaggle dataset table.
+train_customers,customer_city,VARCHAR,89316,jandira | ilhabela | novo hamburgo,Raw Kaggle dataset table.
+train_customers,customer_state,VARCHAR,89316,RJ | BA | SP,Raw Kaggle dataset table.
+train_order_item_sales,order_id,VARCHAR,2529486,VjTVGzqe8U6R | 0QqNX4xLriht | z9Zr742C0ASe,Detailed item-level joined view kept for transparency.
+train_order_item_sales,customer_id,VARCHAR,2529486,tSG89uyaK6MS | rAV7gKaOWkEy | 8tpStNEuJ43p,Detailed item-level joined view kept for transparency.
+train_order_item_sales,order_status,VARCHAR,2529486,shipped | approved | canceled,Detailed item-level joined view kept for transparency.
+train_order_item_sales,order_purchase_timestamp,TIMESTAMP_NS,2529486,2018-02-23 14:49:39 | 2018-04-10 00:17:56 | 2018-06-15 15:44:21,Detailed item-level joined view kept for transparency.
+train_order_item_sales,order_month,TIMESTAMP,2529486,2017-10-01 | 2017-12-01 | 2017-04-01,Detailed item-level joined view kept for transparency.
+train_order_item_sales,product_id,VARCHAR,2529486,V3ksL8RRt2uO | 2oRZ0O0Cvxg1 | UjLE7WsWfgrO,Detailed item-level joined view kept for transparency.
+train_order_item_sales,product_category_name,VARCHAR,2529486,air_conditioning | christmas_supplies | computers_accessories,Detailed item-level joined view kept for transparency.
+train_order_item_sales,seller_id,VARCHAR,2529486,K0qPVGdA91KO | Wk0JznmZOo6h | VnAPb1lEZYQ6,Detailed item-level joined view kept for transparency.
+train_order_item_sales,price,DOUBLE,2529486,37.84 | 820.05 | 98.62,Detailed item-level joined view kept for transparency.
+train_order_item_sales,shipping_charges,DOUBLE,2529486,10.5 | 21.91 | 47.82,Detailed item-level joined view kept for transparency.
+train_order_item_sales,customer_city,VARCHAR,2529486,itaperuna | apora | sao joao de meriti,Detailed item-level joined view kept for transparency.
+train_order_item_sales,customer_state,VARCHAR,2529486,RS | CE | SC,Detailed item-level joined view kept for transparency.
+train_order_sales,order_id,VARCHAR,2529486,43It0OEHVyJe | PBvPGqQxwFDV | vFUriN4pz2Bi,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,customer_id,VARCHAR,2529486,TDEBQrhIwApB | rgjb3WchpjHg | oZqYD7eyV1EJ,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,order_status,VARCHAR,2529486,shipped | canceled | processing,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,order_purchase_timestamp,TIMESTAMP_NS,2529486,2018-07-17 15:21:10 | 2017-05-05 17:23:59 | 2017-08-16 22:58:04,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,order_month,TIMESTAMP,2529486,2018-08-01 | 2017-05-01 | 2017-01-01,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,product_id,VARCHAR,2529486,kuUbPNBMgk7o | uCnShK796Rpb | yZJweQSasMAW,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,product_category_name,VARCHAR,2529486,construction_tools_construction | industry_commerce_and_business | food_drink,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,seller_id,VARCHAR,2529486,XePbD5Ocm6Yk | cijw7pZK3THP | V74ci3dl1Npa,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,price,DOUBLE,2529486,264.5 | 966.9 | 26.77,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,shipping_charges,DOUBLE,2529486,1.64 | 6.87 | 5.26,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,customer_city,VARCHAR,2529486,lorena | rio de janeiro | porto alegre,Alias of train_order_item_sales kept for compatibility.
+train_order_sales,customer_state,VARCHAR,2529486,RN | AC | PI,Alias of train_order_item_sales kept for compatibility.
+train_order_summary,order_id,VARCHAR,89316,43It0OEHVyJe | PBvPGqQxwFDV | vFUriN4pz2Bi,Detailed order-level joined view kept for transparency.
+train_order_summary,customer_id,VARCHAR,89316,TDEBQrhIwApB | rgjb3WchpjHg | oZqYD7eyV1EJ,Detailed order-level joined view kept for transparency.
+train_order_summary,order_status,VARCHAR,89316,shipped | processing | canceled,Detailed order-level joined view kept for transparency.
+train_order_summary,order_purchase_timestamp,TIMESTAMP_NS,89316,2017-10-22 18:57:54 | 2018-03-15 11:13:23 | 2018-07-18 18:42:47,Detailed order-level joined view kept for transparency.
+train_order_summary,order_month,TIMESTAMP,89316,2017-03-01 | 2018-01-01 | 2017-10-01,Detailed order-level joined view kept for transparency.
+train_order_summary,total_payment_value,DOUBLE,89316,87.3 | 98.42 | 283.61,Detailed order-level joined view kept for transparency.
+train_order_summary,max_payment_installments,BIGINT,89316,11 | 16 | 0,Detailed order-level joined view kept for transparency.
+train_order_summary,payment_types,VARCHAR,89316,voucher | credit_card | debit_card,Detailed order-level joined view kept for transparency.
+train_order_summary,customer_city,VARCHAR,89316,jandira | ilhabela | novo hamburgo,Detailed order-level joined view kept for transparency.
+train_order_summary,customer_state,VARCHAR,89316,PR | SP | MG,Detailed order-level joined view kept for transparency.
+train_orderitems,order_id,VARCHAR,89316,XupzjrovQeez | tOTdnjpI8Udp | ebR5efLCCpiq,Raw Kaggle dataset table.
+train_orderitems,product_id,VARCHAR,89316,YCMS6jUWbEbe | V84ooqHQgeH2 | kgF2KLJ8Ao3M,Raw Kaggle dataset table.
+train_orderitems,seller_id,VARCHAR,89316,V8Stg8HdXCTe | STj3c88kfxpu | B025lNndXwWx,Raw Kaggle dataset table.
+train_orderitems,price,DOUBLE,89316,264.5 | 966.9 | 68.0,Raw Kaggle dataset table.
+train_orderitems,shipping_charges,DOUBLE,89316,59.0 | 37.93 | 99.34,Raw Kaggle dataset table.
+train_orders,order_id,VARCHAR,89316,VjTVGzqe8U6R | 0QqNX4xLriht | z9Zr742C0ASe,Raw Kaggle dataset table.
+train_orders,customer_id,VARCHAR,89316,85jiDiGSfhTu | yOjH9Exn64WQ | bEh2OYyGVzcI,Raw Kaggle dataset table.
+train_orders,order_status,VARCHAR,89316,canceled | processing | invoiced,Raw Kaggle dataset table.
+train_orders,order_purchase_timestamp,TIMESTAMP_NS,89316,2018-05-07 22:34:11 | 2018-05-18 18:52:53 | 2018-02-05 09:06:12,Raw Kaggle dataset table.
+train_orders,order_approved_at,TIMESTAMP_NS,89316,2018-03-15 11:29:14 | 2017-08-18 02:35:25 | 2018-07-18 18:55:28,Raw Kaggle dataset table.
+train_orders,order_delivered_timestamp,TIMESTAMP_NS,89316,2018-06-25 22:27:56 | 2018-03-06 07:14:36 | 2017-09-20 22:03:52,Raw Kaggle dataset table.
+train_orders,order_estimated_delivery_date,TIMESTAMP_NS,89316,2017-11-09 | 2018-03-13 | 2018-04-05,Raw Kaggle dataset table.
+train_payments,order_id,VARCHAR,89316,Axfy13Hk4PIk | NpJz7zF9U1ae | qcDbJ8F0FIjM,Raw Kaggle dataset table.
+train_payments,payment_sequential,BIGINT,89316,26 | 22 | 23,Raw Kaggle dataset table.
+train_payments,payment_type,VARCHAR,89316,wallet | credit_card | voucher,Raw Kaggle dataset table.
+train_payments,payment_installments,BIGINT,89316,2 | 15 | 22,Raw Kaggle dataset table.
+train_payments,payment_value,DOUBLE,89316,163.1 | 137.01 | 712.65,Raw Kaggle dataset table.
+train_products,product_id,VARCHAR,89316,qejhpMGGVcsl | vndXhZ66Bwpl | tfgKHMdnTKpJ,Raw Kaggle dataset table.
+train_products,product_category_name,VARCHAR,89316,health_beauty | furniture_decor | electronics,Raw Kaggle dataset table.
+train_products,product_weight_g,DOUBLE,89316,2800.0 | 375.0 | 237.0,Raw Kaggle dataset table.
+train_products,product_length_cm,DOUBLE,89316,100.0 | 37.0 | 22.0,Raw Kaggle dataset table.
+train_products,product_height_cm,DOUBLE,89316,14.0 | 40.0 | 68.0,Raw Kaggle dataset table.
+train_products,product_width_cm,DOUBLE,89316,14.0 | 40.0 | 68.0,Raw Kaggle dataset table.

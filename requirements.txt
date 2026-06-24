@@ -1,0 +1,12 @@
+pandas
+duckdb
+sqlglot
+scikit-learn
+joblib
+requests
+plotly
+streamlit
+openpyxl
+xlrd
+notebook
+ipykernel
